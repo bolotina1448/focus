@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final AUTH:Ljava/lang/String; = "ru.fokus.tetrad.restored.photos"
+.field public static final AUTH:Ljava/lang/String; = "ru.fokus.tetrad.ollama.photos"
 
 
 # direct methods
@@ -113,7 +113,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "content://ru.fokus.tetrad.restored.photos/"
+    const-string v1, "content://ru.fokus.tetrad.ollama.photos/"
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

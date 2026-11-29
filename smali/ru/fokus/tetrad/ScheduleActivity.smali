@@ -1792,14 +1792,14 @@
     .line 416
     iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity;->store:Lru/fokus/tetrad/Store;
 
-    invoke-virtual {v0}, Lru/fokus/tetrad/Store;->aiReady()Z
+    invoke-static {v0}, Lru/fokus/tetrad/ScheduleOllama;->ready(Lru/fokus/tetrad/Store;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
     .line 417
-    const-string v0, "\u0414\u043b\u044f \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u0432\u0430\u043d\u0438\u044f \u043d\u0443\u0436\u0435\u043d \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0451\u043d\u043d\u044b\u0439 \u0418\u0418 (\u2699 \u2192 \u0418\u0418-\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430)."
+    const-string v0, "\u0414\u043b\u044f \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u0432\u0430\u043d\u0438\u044f \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0438 \u0418\u0418 \u0438\u043b\u0438 Ollama \u0432 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430\u0445."
 
     iput-object v0, p0, Lru/fokus/tetrad/ScheduleActivity;->error:Ljava/lang/String;
 
@@ -3418,13 +3418,13 @@
     :goto_1
     iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity;->store:Lru/fokus/tetrad/Store;
 
-    invoke-virtual {v0}, Lru/fokus/tetrad/Store;->aiReady()Z
+    invoke-static {v0}, Lru/fokus/tetrad/ScheduleOllama;->ready(Lru/fokus/tetrad/Store;)Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    const-string v0, "\u0414\u043b\u044f \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u0432\u0430\u043d\u0438\u044f \u043d\u0443\u0436\u0435\u043d \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0451\u043d\u043d\u044b\u0439 \u0418\u0418 (\u2699 \u2192 \u0418\u0418-\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0430)."
+    const-string v0, "\u0414\u043b\u044f \u0440\u0430\u0441\u043f\u043e\u0437\u043d\u0430\u0432\u0430\u043d\u0438\u044f \u043f\u043e\u0434\u043a\u043b\u044e\u0447\u0438 \u0418\u0418 \u0438\u043b\u0438 Ollama \u0432 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0430\u0445."
 
     const/high16 v1, 0x41500000    # 13.0f
 
@@ -3668,7 +3668,7 @@
     .line 73
     iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity;->store:Lru/fokus/tetrad/Store;
 
-    invoke-virtual {v1}, Lru/fokus/tetrad/Store;->aiReady()Z
+    invoke-static {v1}, Lru/fokus/tetrad/ScheduleOllama;->ready(Lru/fokus/tetrad/Store;)Z
 
     move-result v1
 

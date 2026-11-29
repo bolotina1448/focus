@@ -18,6 +18,8 @@
 
 
 # instance fields
+.field private final ollama:Lru/fokus/tetrad/ScheduleOllama;
+
 .field final synthetic this$0:Lru/fokus/tetrad/ScheduleActivity;
 
 .field final synthetic val$forced:I
@@ -31,7 +33,7 @@
 
 # direct methods
 .method constructor <init>(Lru/fokus/tetrad/ScheduleActivity;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
+    .locals 2
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()V"
@@ -51,6 +53,16 @@
     iput-object p5, p0, Lru/fokus/tetrad/ScheduleActivity$22;->val$todayName:Ljava/lang/String;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    invoke-static {p1}, Lru/fokus/tetrad/ScheduleActivity;->access$1100(Lru/fokus/tetrad/ScheduleActivity;)Lru/fokus/tetrad/Store;
+
+    move-result-object v1
+
+    new-instance v0, Lru/fokus/tetrad/ScheduleOllama;
+
+    invoke-direct {v0, p1, v1}, Lru/fokus/tetrad/ScheduleOllama;-><init>(Landroid/content/Context;Lru/fokus/tetrad/Store;)V
+
+    iput-object v0, p0, Lru/fokus/tetrad/ScheduleActivity$22;->ollama:Lru/fokus/tetrad/ScheduleOllama;
 
     return-void
 .end method
@@ -237,17 +249,7 @@
     move-result-object v3
 
     .line 460
-    iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-virtual {v0}, Lru/fokus/tetrad/ScheduleActivity;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-static {v1}, Lru/fokus/tetrad/ScheduleActivity;->access$1100(Lru/fokus/tetrad/ScheduleActivity;)Lru/fokus/tetrad/Store;
-
-    move-result-object v1
+    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->ollama:Lru/fokus/tetrad/ScheduleOllama;
 
     const/4 v2, 0x0
 
@@ -257,7 +259,7 @@
 
     const/16 v5, 0xbb8
 
-    invoke-static/range {v0 .. v5}, Lru/fokus/tetrad/AiClient;->complete(Landroid/content/Context;Lru/fokus/tetrad/Store;Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
+    invoke-virtual/range {v1 .. v5}, Lru/fokus/tetrad/ScheduleOllama;->complete(Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -435,17 +437,7 @@
     move-result-object v3
 
     .line 468
-    iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-virtual {v0}, Lru/fokus/tetrad/ScheduleActivity;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-static {v1}, Lru/fokus/tetrad/ScheduleActivity;->access$1100(Lru/fokus/tetrad/ScheduleActivity;)Lru/fokus/tetrad/Store;
-
-    move-result-object v1
+    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->ollama:Lru/fokus/tetrad/ScheduleOllama;
 
     const/4 v2, 0x0
 
@@ -455,7 +447,7 @@
 
     const/16 v5, 0xdac
 
-    invoke-static/range {v0 .. v5}, Lru/fokus/tetrad/AiClient;->complete(Landroid/content/Context;Lru/fokus/tetrad/Store;Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
+    invoke-virtual/range {v1 .. v5}, Lru/fokus/tetrad/ScheduleOllama;->complete(Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -519,17 +511,7 @@
     const-string v3, "\u041d\u0430 \u0444\u043e\u0442\u043e \u2014 \u0448\u043a\u043e\u043b\u044c\u043d\u043e\u0435 \u0440\u0430\u0441\u043f\u0438\u0441\u0430\u043d\u0438\u0435. \u041a\u0430\u043a\u0438\u0435 \u0434\u043d\u0438 \u043d\u0435\u0434\u0435\u043b\u0438 \u043d\u0430 \u043d\u0451\u043c \u0435\u0441\u0442\u044c? \u041e\u0442\u0432\u0435\u0442\u044c \u043e\u0434\u043d\u043e\u0439 \u0441\u0442\u0440\u043e\u043a\u043e\u0439: \u0414\u041d\u0418: \u043f\u043e\u043d\u0435\u0434\u0435\u043b\u044c\u043d\u0438\u043a, \u0432\u0442\u043e\u0440\u043d\u0438\u043a"
 
     .line 475
-    iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-virtual {v0}, Lru/fokus/tetrad/ScheduleActivity;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-static {v1}, Lru/fokus/tetrad/ScheduleActivity;->access$1100(Lru/fokus/tetrad/ScheduleActivity;)Lru/fokus/tetrad/Store;
-
-    move-result-object v1
+    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->ollama:Lru/fokus/tetrad/ScheduleOllama;
 
     const/4 v2, 0x0
 
@@ -539,7 +521,7 @@
 
     const/16 v5, 0x64
 
-    invoke-static/range {v0 .. v5}, Lru/fokus/tetrad/AiClient;->complete(Landroid/content/Context;Lru/fokus/tetrad/Store;Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
+    invoke-virtual/range {v1 .. v5}, Lru/fokus/tetrad/ScheduleOllama;->complete(Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
 
     move-result-object v0
 
@@ -671,17 +653,7 @@
 
     .line 483
     :try_start_2
-    iget-object v0, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-virtual {v0}, Lru/fokus/tetrad/ScheduleActivity;->getApplicationContext()Landroid/content/Context;
-
-    move-result-object v0
-
-    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->this$0:Lru/fokus/tetrad/ScheduleActivity;
-
-    invoke-static {v1}, Lru/fokus/tetrad/ScheduleActivity;->access$1100(Lru/fokus/tetrad/ScheduleActivity;)Lru/fokus/tetrad/Store;
-
-    move-result-object v1
+    iget-object v1, p0, Lru/fokus/tetrad/ScheduleActivity$22;->ollama:Lru/fokus/tetrad/ScheduleOllama;
 
     const/4 v2, 0x0
 
@@ -691,7 +663,7 @@
 
     const/16 v5, 0x9c4
 
-    invoke-static/range {v0 .. v5}, Lru/fokus/tetrad/AiClient;->complete(Landroid/content/Context;Lru/fokus/tetrad/Store;Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
+    invoke-virtual/range {v1 .. v5}, Lru/fokus/tetrad/ScheduleOllama;->complete(Ljava/lang/String;Ljava/util/List;Ljava/util/List;I)Ljava/lang/String;
 
     move-result-object v0
 

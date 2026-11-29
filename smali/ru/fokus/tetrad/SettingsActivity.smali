@@ -1690,6 +1690,14 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
 
+    iget-object v2, p0, Lru/fokus/tetrad/SettingsActivity;->store:Lru/fokus/tetrad/Store;
+
+    invoke-static {p0, v2}, Lru/fokus/tetrad/ScheduleOllama;->settingsCard(Landroid/app/Activity;Lru/fokus/tetrad/Store;)Landroid/view/View;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Landroid/widget/LinearLayout;->addView(Landroid/view/View;)V
+
     .line 163
     invoke-static {p0}, Lru/fokus/tetrad/Ui;->card(Landroid/content/Context;)Landroid/widget/LinearLayout;
 

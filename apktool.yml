@@ -1,5 +1,5 @@
 version: 2.12.1
-apkFileName: FokusTetrad-3.7.apk
+apkFileName: FokusTetrad-3.8.apk
 usesFramework:
   ids:
   - 1
@@ -9,7 +9,7 @@ sdkInfo:
 packageInfo:
   forcedPackageId: 127
 versionInfo:
-  versionCode: 21
-  versionName: 3.7
+  versionCode: 22
+  versionName: 3.8
 doNotCompress:
 - arsc
